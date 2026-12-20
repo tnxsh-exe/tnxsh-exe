@@ -61,11 +61,64 @@ I got here by taking things apart to see why they broke, and that habit is still
 
 ## Selected work
 
-| Project | What it does | Stack | Status |
-|---|---|---|---|
-| **Aether** | AI productivity platform that learns how you work — captures repetitive action sequences, clusters them into patterns, and generates sandboxed Python/JS macros for you to review before anything runs. | React · TypeScript · FastAPI · SQLite · LLM · Docker | In design · flagship |
-| **Local LLM Chat** | Desktop chat app that runs Llama 3.2 1B fully on CPU with no API keys, downloading the model from Hugging Face on first run. | Python · Tkinter · llama-cpp-python | Built · Dec 2026 |
-| **Orbit** | 3D explorer for embeddings — orbit, zoom and filter point clouds, or reshape the space live with t-SNE / UMAP. | Three.js · React Three Fiber · React | Roadmap 2027 |
+<table>
+<tr>
+<td width="33%" valign="top">
+
+#### AI productivity
+
+---
+
+<img src="assets/cover-aether.svg" width="100%" alt="Aether — workflow automation cover">
+
+<sub>01</sub>
+
+**Aether.** learns how you work
+
+AI productivity platform that captures repetitive action sequences, clusters them into patterns, and generates sandboxed Python/JS macros you review before anything runs.
+
+<sub>React · TypeScript · FastAPI · SQLite · LLM · Docker</sub>
+<br><sub>In design · flagship</sub>
+
+</td>
+<td width="33%" valign="top">
+
+#### Local AI
+
+---
+
+<img src="assets/cover-chat.svg" width="100%" alt="Local LLM Chat cover">
+
+<sub>02</sub>
+
+**Local LLM Chat.** runs on your CPU
+
+Desktop chat app that runs Llama 3.2 1B fully on CPU with no API keys, downloading the model from Hugging Face on first run.
+
+<sub>Python · Tkinter · llama-cpp-python</sub>
+<br><sub>Built · Dec 2026</sub>
+
+</td>
+<td width="34%" valign="top">
+
+#### 3D data
+
+---
+
+<img src="assets/cover-orbit.svg" width="100%" alt="Orbit — 3D embedding explorer cover">
+
+<sub>03</sub>
+
+**Orbit.** makes embeddings explorable
+
+3D explorer for embeddings — orbit, zoom and filter point clouds, or reshape the space live with t-SNE / UMAP.
+
+<sub>Three.js · React Three Fiber · React</sub>
+<br><sub>Roadmap 2027</sub>
+
+</td>
+</tr>
+</table>
 
 <sub>Also on the 2027 roadmap: Nexus (CRDT collaboration) · DocuMind (RAG over your PDFs) · CodePilot · MeetingSense · VisionGuard · SentimentFlow · PromptForge · DataDock · VoiceOps · ResumeAI.</sub>
 

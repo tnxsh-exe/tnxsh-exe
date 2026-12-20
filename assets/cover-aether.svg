@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300" role="img" aria-label="Aether cover">
+  <defs><clipPath id="c"><rect width="400" height="300"/></clipPath></defs>
+  <g clip-path="url(#c)">
+    <rect width="400" height="300" fill="#ff3b30"/>
+    <path d="M-30 228 C 40 228 60 78 132 78 C 204 78 204 228 274 228 C 334 228 352 122 432 122" fill="none" stroke="#f4efe6" stroke-width="28" stroke-linecap="round"/>
+    <path d="M-30 262 C 56 262 76 112 148 112 C 214 112 220 252 290 252" fill="none" stroke="#0e0e0e" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="132" cy="78" r="15" fill="#0e0e0e"/>
+    <circle cx="132" cy="78" r="5.5" fill="#f4efe6"/>
+    <rect x="306" y="34" width="22" height="22" fill="#0e0e0e" transform="rotate(18 317 45)"/>
+    <circle cx="56" cy="58" r="7" fill="#0e0e0e"/>
+    <circle cx="356" cy="206" r="9" fill="#f4efe6"/>
+  </g>
+</svg>

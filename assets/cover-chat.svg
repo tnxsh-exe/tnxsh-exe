@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300" role="img" aria-label="Local LLM Chat cover">
+  <defs><clipPath id="c"><rect width="400" height="300"/></clipPath></defs>
+  <g clip-path="url(#c)">
+    <rect width="400" height="300" fill="#ff3b30"/>
+    <path d="M70 176 L70 212 L108 180 Z" fill="#0e0e0e"/>
+    <rect x="52" y="62" width="216" height="118" rx="28" fill="#0e0e0e"/>
+    <rect x="80" y="94" width="136" height="11" rx="5.5" fill="#f4efe6"/>
+    <rect x="80" y="118" width="92" height="11" rx="5.5" fill="#f4efe6"/>
+    <rect x="80" y="142" width="116" height="11" rx="5.5" fill="#f4efe6"/>
+    <path d="M322 190 L342 210 L344 184 Z" fill="#f4efe6"/>
+    <rect x="204" y="170" width="142" height="70" rx="24" fill="#f4efe6"/>
+    <rect x="228" y="192" width="86" height="10" rx="5" fill="#0e0e0e"/>
+    <rect x="228" y="210" width="54" height="10" rx="5" fill="#0e0e0e"/>
+    <circle cx="330" cy="66" r="10" fill="#f4efe6"/>
+    <circle cx="66" cy="248" r="6" fill="#0e0e0e"/>
+  </g>
+</svg>
