@@ -1,0 +1,32 @@
+{
+  "name": "Tushar Gahlot",
+  "handle": "tnxsh-exe",
+  "role": "CS student · AI/ML engineer",
+  "tagline": "building Aether, an AI that learns how you work.",
+  "status": "open to internships & collaborations",
+  "cards": [
+    {
+      "file": "card-roadmap.svg",
+      "label": "Roadmap 2027",
+      "value": "12",
+      "unit": "projects",
+      "bar": 0.25,
+      "note": "3 flagships · 9 more queued"
+    },
+    {
+      "file": "card-building.svg",
+      "label": "Building now",
+      "value": "Aether",
+      "unit": "in design",
+      "bar": 0.3,
+      "note": "habit learning → sandboxed scripts"
+    },
+    {
+      "file": "card-learning.svg",
+      "label": "Learning now",
+      "value": "LLM pipelines",
+      "bar": 0.5,
+      "note": "real-time sync · 3D interfaces"
+    }
+  ]
+}
